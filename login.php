@@ -15,7 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if (!$identifier || !$password) {
         $error = 'All fields are required.';
-    } elseif ($identifier === 'admin' && $password === 'adminadmin') {
+    } elseif ($identifier === 'admin' && $password === 'admin') {
         $_SESSION['admin_logged_in'] = true;
         header('Location: admin.php');
         exit;
